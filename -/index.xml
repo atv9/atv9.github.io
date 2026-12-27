@@ -11,7 +11,7 @@ https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
 
 #EXTINF:-1,KNMusic RU
 #EXTGRP:🇦🇿 Азербайджан
-https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
+https://tv.my-control-panel.eu/hls/64f7905f-ba7c-48fa-bbb9-ac85b1b0aa51/index.m3u8
 
 #EXTINF:-1 tvg-id="AyazTV.az@SD",Ayaz TV
 #EXTGRP:🇦🇿 Азербайджан
@@ -193,27 +193,27 @@ http://185.32.44.154/muztv/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/a/zhara.png",Жара
 #EXTGRP:🎶 Музыкальные
-#http://mfe.cliptv.az/dash/JaraTv_SDdfrt67.ism/playlist.mpd
+http://mfe.cliptv.az/dash/JaraTv_SDdfrt67.ism/playlist.mpd
 #http://185.32.44.154/stv/index.m3u8
-http://stream.mcquack.net/386/index.m3u8
+#http://stream.mcquack.net/386/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/a/eplus.png",Europa Plus TV
 #EXTGRP:🎶 Музыкальные
 #http://mfe.cliptv.az/dash/Evropa_Plus_TV_SDwert5689k.ism/playlist.mpd
-#http://185.32.44.154/europaplus/index.m3u8
-http://stream.mcquack.net/184/index.m3u8
+http://185.32.44.154/europaplus/index.m3u8
+#http://stream.mcquack.net/184/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/a/muz1.png",Музыка Первого
 #EXTGRP:🎶 Музыкальные
 #http://streaming.tv-teleport.ru/Muzika_Pervogo/tracks-v1a1/mono.m3u8
-#http://185.32.44.154/muzika1/index.m3u8
-http://stream.mcquack.net/153/index.m3u8
+http://185.32.44.154/muzika1/index.m3u8
+#http://stream.mcquack.net/153/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/a/bridgerh.png",Bridge TV Русский хит
 #EXTGRP:🎶 Музыкальные
 #EXTVLCOPT:http-user-agent=SmartSDK
-#http://185.32.44.154/dangetv/index.m3u8
-http://stream.mcquack.net/320/index.m3u8
+http://185.32.44.154/dangetv/index.m3u8
+#http://stream.mcquack.net/320/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/a/bridge.png",Bridge TV
 #EXTGRP:🎶 Музыкальные
@@ -262,8 +262,8 @@ https://hls-video01.cdnvideo.ru/video01/smil:video01.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/domashniy.png",Домашний HD
 #EXTGRP:📽️ Кино и сериалы
 #EXTVLCOPT:http-user-agent=SmartSDK
-#http://mfe.cliptv.az/dash/Domashniy_SDdppq23v.ism/playlist.mpd
-http://stream.mcquack.net/227/index.m3u8
+http://mfe.cliptv.az/dash/Domashniy_SDdppq23v.ism/playlist.mpd
+#http://stream.mcquack.net/227/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/sapfir.png",Сапфир
 #EXTGRP:📽️ Кино и сериалы
@@ -300,8 +300,8 @@ http://stream.mcquack.net/363/index.m3u8
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/hollywood.png",Hollywood
 #EXTGRP:📽️ Кино и сериалы
 #http://mfe.cliptv.az/dash/Hollywood_SDkhg357.ism/playlist.mpd
-#http://185.32.44.154/hollywood/tracks-v1a1/mono.m3u8
-http://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
+http://185.32.44.154/hollywood/tracks-v1a1/mono.m3u8
+#http://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/hollywoodhd.png",Hollywood HD
 #EXTGRP:📽️ Кино и сериалы
@@ -309,8 +309,8 @@ http://stream.mcquack.net/268/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/cinema.png",Cinema
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/Cinema_SDjhjhjh56.ism/playlist.mpd
-http://stream.mcquack.net/62/index.m3u8
+http://mfe.cliptv.az/dash/Cinema_SDjhjhjh56.ism/playlist.mpd
+#http://stream.mcquack.net/62/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/a1.png",А1
 #EXTGRP:📽️ Кино и сериалы
@@ -335,13 +335,13 @@ http://mfe.cliptv.az/dash/Amedia_Premium_HD_PIVghghgh56.ism/playlist.mpd
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/tv1000.png",TV1000
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/TV1000_SDdhopq23e.ism/playlist.mpd
-http://stream.mcquack.net/110/index.m3u8
+http://mfe.cliptv.az/dash/TV1000_SDdhopq23e.ism/playlist.mpd
+#http://stream.mcquack.net/110/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/tv1000a.png",TV1000 Action
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/TV1000_Action_SDqwdfbn54.ism/playlist.mpd
-http://stream.mcquack.net/100/index.m3u8
+http://mfe.cliptv.az/dash/TV1000_Action_SDqwdfbn54.ism/playlist.mpd
+#http://stream.mcquack.net/100/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/tv1000rk.png",TV1000 Русское кино
 #EXTGRP:📽️ Кино и сериалы
@@ -354,18 +354,18 @@ http://stream.mcquack.net/258/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/vipm.png",VIP Megahit
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/VIP_Megahit_HD_PIVuyhjmn45.ism/playlist.mpd
-http://stream.mcquack.net/200/index.m3u8
+http://mfe.cliptv.az/dash/VIP_Megahit_HD_PIVuyhjmn45.ism/playlist.mpd
+#http://stream.mcquack.net/200/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/vipc.png",VIP Comedy
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/VIP_Comedy_HD_PIVqwcvrtui79.ism/playlist.mpd
-http://stream.mcquack.net/201/index.m3u8
+http://mfe.cliptv.az/dash/VIP_Comedy_HD_PIVqwcvrtui79.ism/playlist.mpd
+#http://stream.mcquack.net/201/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/vipp.png",VIP Premiere
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/VIP_Premium_HD_PIVqwerty89.ism/playlist.mpd
-http://stream.mcquack.net/202/index.m3u8
+http://mfe.cliptv.az/dash/VIP_Premium_HD_PIVqwerty89.ism/playlist.mpd
+#http://stream.mcquack.net/202/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/vips.png",VIP Serial
 #EXTGRP:📽️ Кино и сериалы
@@ -402,8 +402,8 @@ http://mfe.cliptv.az/dash/Kinohit_SDqwecvrt672.ism/playlist.mpd
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/nastroykino.png",МУЖСКОЕ КИНО
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/Mujskoye_Kino_SDpoiu876.ism/playlist.mpd
-http://stream.mcquack.net/107/index.m3u8
+http://mfe.cliptv.az/dash/Mujskoye_Kino_SDpoiu876.ism/playlist.mpd
+#http://stream.mcquack.net/107/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/nastroykino.png",НАШЕ НОВОЕ КИНО
 #EXTGRP:📽️ Кино и сериалы
@@ -420,8 +420,8 @@ http://mfe.cliptv.az/dash/Indiyskoe_Kino_SDfdghj4.ism/playlist.mpd
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/nastroykino.png",КИНОУЖАС
 #EXTGRP:📽️ Кино и сериалы
 #http://sc.id-tv.kz/Kinouzhas_hd.m3u8
-#http://65.21.196.155/russia/kinouzhas/playlist.m3u8
-http://stream.mcquack.net/278/index.m3u8
+http://65.21.196.155/russia/kinouzhas/playlist.m3u8
+#http://stream.mcquack.net/278/index.m3u8
 
 
 
@@ -435,8 +435,8 @@ http://mfe.cliptv.az/dash/Sony_Sci_Fi_SDifz36n.ism/playlist.mpd
 
 #EXTINF:-1 tvg-id="sony-turbo" tvg-logo="http://aztv.github.io/b/sonyt.png",Black
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/Sony_Turbo_SD_PIVqhor567.ism/playlist.mpd
-http://stream.mcquack.net/263/index.m3u8
+http://mfe.cliptv.az/dash/Sony_Turbo_SD_PIVqhor567.ism/playlist.mpd
+#http://stream.mcquack.net/263/index.m3u8
 
 
 
@@ -444,13 +444,13 @@ http://stream.mcquack.net/263/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/kinotv.png",КИНО ТВ
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/Kino_TV_HDwnwnh67.ism/playlist.mpd
-http://stream.mcquack.net/221/index.m3u8
+http://mfe.cliptv.az/dash/Kino_TV_HDwnwnh67.ism/playlist.mpd
+#http://stream.mcquack.net/221/index.m3u8
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/eurokino.png",Еврокино
 #EXTGRP:📽️ Кино и сериалы
-#http://mfe.cliptv.az/dash/Evrokino_SDas67gh.ism/playlist.mpd
-http://stream.mcquack.net/385/index.m3u8
+http://mfe.cliptv.az/dash/Evrokino_SDas67gh.ism/playlist.mpd
+#http://stream.mcquack.net/385/index.m3u8
 
 
 #EXTINF:-1 tvg-logo="http://aztv.github.io/b/domkino.png",Дом кино
