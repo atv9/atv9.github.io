@@ -9,9 +9,13 @@ http://mfe.cliptv.az/dash/MuzTV_Azeri_SDyt0160r56_re.ism/playlist.mpd
 #https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
 
+#EXTINF:-1,KNMusic RU
+#EXTGRP:🇦🇿 Азербайджан
+https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
+
 #EXTINF:-1 tvg-id="AyazTV.az@SD",Ayaz TV
 #EXTGRP:🇦🇿 Азербайджан
-https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/720p/720p.m3u8
 
 #EXTINF:-1,MAHNI TV
 #EXTGRP:🇦🇿 Азербайджан
