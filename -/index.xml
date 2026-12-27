@@ -6,7 +6,8 @@ http://mfe.cliptv.az/dash/MuzTV_Azeri_SDyt0160r56_re.ism/playlist.mpd
 
 #EXTINF:-1 tvg-id="KNMusicTV.az@SD",KN Music TV
 #EXTGRP:🇦🇿 Азербайджан
-https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+https://knmusictv.ozelip.com:3573/hybrid/play.m3u8
 
 #EXTINF:-1 tvg-id="AyazTV.az@SD",Ayaz TV
 #EXTGRP:🇦🇿 Азербайджан
